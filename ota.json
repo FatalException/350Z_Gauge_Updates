@@ -1,9 +1,9 @@
 {
   "A": {
-    "version": "v0.992",
-    "url": "https://raw.githubusercontent.com/FatalException/350Z_Gauge_Updates/main/ota_v0.992_A.bin",
-    "size": 1759840,
-    "sha256": "929a5d65d6349202b3d4f507f50f8dfc2e1c564c25c9ecfc5d996cb6b6a1d214"
+    "version": "v0.991",
+    "url": "https://raw.githubusercontent.com/FatalException/350Z_Gauge_Updates/main/ota_v0.991_A.bin",
+    "size": 1759856,
+    "sha256": "31324fa175729acc7eb8b2709df54c697db69f2ab2e1064591af4d062f1545a8"
   },
   "B": {
     "version": "v0.99",
